@@ -1,6 +1,6 @@
 ## MVP Feature List
 List of features needed for the minimum viable product, MVP<br />
-Link: [mvp-feature-list](https://github.com/martinson-r/Headcanon_App/wiki/MVP-Feature-List)
+Link: [mvp-feature-list](https://github.com/martinson-r/Headcanon-App/wiki/MVP-Feature-List)
 
 ## Database Schema
 Schema of the PostgresQL database<br />
