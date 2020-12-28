@@ -104,3 +104,6 @@ createdAt | datetime | not null
 updatedAt | datetime | not null
 * Sequelize `belongsTo` `Users` association
 * Sequelize `hasMany` `Fics` association
+
+## `Database Schema Diagram`
+![database schema diagram](https://i.imgur.com/6QvGodO.png)
