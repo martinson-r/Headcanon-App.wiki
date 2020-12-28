@@ -4,4 +4,4 @@ Link: [mvp-feature-list](https://github.com/martinson-r/Headcanon-App/wiki/MVP-F
 
 ## Database Schema
 Schema of the PostgresQL database<br />
-Link: [database-schema](https://github.com/martinson-r/Headcanon_App/wiki/Database-Schema)
+Link: [database-schema](https://github.com/martinson-r/Headcanon-App/wiki/Database-Schema)
