@@ -106,4 +106,4 @@ updatedAt | datetime | not null
 * Sequelize `hasMany` `Fics` association
 
 ## `Database Schema Diagram`
-![database schema diagram](https://i.imgur.com/6QvGodO.png)
+![database schema diagram](https://i.imgur.com/ui6lbv9.png)
