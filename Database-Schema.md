@@ -15,14 +15,6 @@ updatedAt | datetime | not null
 * Sequelize `hasMany` `Reviews` association
 * Sequelize `belongsToMany` `UserFriends` association through `UserLists`
 
-## `FriendsLists`
-column name | data type | details
------------ | --------- | -------
-id | integer | not null, primary key
-userId | integer | not null, foreign key
-userFriendsId | integer | not null, foreign key
-* Sequelize Join Table between `Users` and `FriendsLists`
-
 ## `Fics`
 column name | data type | details
 ----------- | --------- | -------
