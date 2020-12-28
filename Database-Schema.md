@@ -13,6 +13,7 @@ updatedAt | datetime | not null
 * unique on `email`
 * Sequelize `belongsToMany` `FicLists` association through `FicShelves`
 * Sequelize `hasMany` `Reviews` association
+* Sequelize `hasMany` `ReadStatuses` association
 * Sequelize `belongsToMany` `UserFriends` association through `UserLists`
 
 ## `Fics`
@@ -29,6 +30,7 @@ updatedAt | datetime | not null
 * Sequelize `belongsToMany` `FicLists` association through `FicShelves`
 * Sequelize `belongsToMany` `Series` association through `SeriesLists`
 * Sequelize `hasMany` `Reviews` association
+* Sequelize `belongsTo` `ReadStatuses` association
 
 ## `FicLists`
 column name | data type | details
@@ -36,7 +38,6 @@ column name | data type | details
 id | integer | not null, primary key
 ficId | integer | not null, foreign key
 privateStatus | boolean | not null
-readStatus | boolean | not null
 createdAt | datetime | not null
 updatedAt | datetime | not null
 * Sequelize `belongsToMany` `Fics` association through `FicShelves`
@@ -91,3 +92,15 @@ link | string | not null
 createdAt | datetime | not null
 updatedAt | datetime | not null
 * Sequelize `belongsTo` `Fics` association through `ListJoins`
+
+## `ReadStatuses`
+column name | data type | details
+----------- | --------- | -------
+id | integer | not null, primary key
+ficId | integer | not null
+userId | integer | not null
+readStatus | boolean | not null
+createdAt | datetime | not null
+updatedAt | datetime | not null
+* Sequelize `belongsTo` `Users` association
+* Sequelize `hasMany` `Fics` association
