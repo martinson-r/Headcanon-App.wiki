@@ -64,7 +64,7 @@ column name | data type | details
 ----------- | --------- | -------
 id | integer | not null, primary key
 ficId | integer | not null, foreign key
-UserId | integer | not null, foreign key
+userId | integer | not null, foreign key
 rating | integer | not null
 review | string | not null, unique
 createdAt | datetime | not null
