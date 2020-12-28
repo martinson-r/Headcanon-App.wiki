@@ -37,6 +37,7 @@ column name | data type | details
 ----------- | --------- | -------
 id | integer | not null, primary key
 ficId | integer | not null, foreign key
+readStatus | boolean | not null
 privateStatus | boolean | not null
 createdAt | datetime | not null
 updatedAt | datetime | not null
