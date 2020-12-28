@@ -23,13 +23,6 @@ userId | integer | not null, foreign key
 userFriendsId | integer | not null, foreign key
 * Sequelize Join Table between `Users` and `FriendsLists`
 
-## `UserFriends`
-column name | data type | details
------------ | --------- | -------
-id | integer | not null, primary key
-userId | integer | not null, foreign key
-* Sequelize `belongsToMany` `Users` association through `UserLists`
-
 ## `Fics`
 column name | data type | details
 ----------- | --------- | -------
@@ -65,23 +58,6 @@ userId | integer | not null, foreign key
 ficListId | integer | not null, foreign key
 createdAt | datetime | not null
 updatedAt | datetime | not null
-
-## `SeriesLists`
-column name | data type | details
------------ | --------- | -------
-id | integer | not null, primary key
-ficId | integer | not null, foreign key
-createdAt | datetime | not null
-updatedAt | datetime | not null
-
-## `Series`
-column name | data type | details
------------ | --------- | -------
-id | integer | not null, primary key
-seriesName | string(50) | not null
-createdAt | datetime | not null
-updatedAt | datetime | not null
-* Sequelize `belongsToMany` `Fics` association through `SeriesLists`
 
 ## `Reviews`
 column name | data type | details
